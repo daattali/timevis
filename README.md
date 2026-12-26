@@ -348,7 +348,7 @@ You can view examples of many of the features supported by checking out
 the [demo Shiny app](https://daattali.com/shiny/timevis-demo/). If you
 want to see how those examples were created, the full code for the
 examples is inside
-[inst/example](https://github.com/daattali/timevis/tree/master/inst/example).
+[inst/examples-shiny/demo](https://github.com/daattali/timevis/tree/master/inst/examples-shiny/demo).
 
 Lastly, if you want to learn how to develop an htmlwidget to have
 similar features as this package, you can check out the
