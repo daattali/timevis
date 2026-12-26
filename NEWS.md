@@ -1,5 +1,6 @@
 # Unreleased
 
+- **DEPRECATION NOTICE** The `runExample()` function is no longer required since {shiny} version 1.8.1 (March 2024). You can now use `shiny::runExample("demo", package = "timevis")` instead of `timevis::runExample()`. (#151)
 - TODO: make a pull request on crosstalk website to add timevis as a compatible widget
 - Add {crosstalk} support for linked brushing and filtering with other crosstalk-enabled widgets (#95)
 - If `id` column is not provided in the data for a timevis, the row names will be used as IDs

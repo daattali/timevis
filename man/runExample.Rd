@@ -2,13 +2,17 @@
 % Please edit documentation in R/runExample.R
 \name{runExample}
 \alias{runExample}
-\title{Run examples of using timevis in a Shiny app}
+\title{Run examples of using timevis in a Shiny app [DEPRECATED]}
 \usage{
 runExample()
 }
 \description{
 This example is also
-\href{https://daattali.com/shiny/timevis-demo/}{available online}.
+\href{https://daattali.com/shiny/timevis-demo/}{available online}.\cr\cr
+\strong{Deprecation Notice:} This function is no longer required since Shiny version
+1.8.1 (March 2024). This function will be removed in a future release of \{timevis\}.
+You can use \code{shiny::runExample("demo", package = "timevis")} instead of
+\code{timevis::runExample()}.
 }
 \examples{
 if (interactive()) {

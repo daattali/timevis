@@ -195,7 +195,7 @@ fluidPage(
   ),
   div(class = "sourcecode",
       "The exact code for all the timelines in this app is",
-      tags$a(href = "https://github.com/daattali/timevis/tree/master/inst/example",
+      tags$a(href = "https://github.com/daattali/timevis/tree/master/inst/examples-shiny/demo",
              "on GitHub")
   )
 )
